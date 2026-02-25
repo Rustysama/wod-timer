@@ -1,0 +1,29 @@
+{
+  "name": "wod-timer",
+  "version": "1.0.0",
+  "description": "Free, open-source WOD timer for CrossFit-style workouts. AMRAP, EMOM, Tabata & For Time with voice cues.",
+  "type": "module",
+  "homepage": "https://movementrebels.github.io/wod-timer/",
+  "author": {
+    "name": "Movement Rebels",
+    "url": "https://movementrebels.com"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.563.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.3.5"
+  }
+}
