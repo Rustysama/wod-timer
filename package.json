@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Free, open-source WOD timer for CrossFit-style workouts. AMRAP, EMOM, Tabata & For Time with voice cues.",
   "type": "module",
-  "homepage": "https://movementrebels.github.io/wod-timer/",
+  "homepage": "https://rustysama.github.io/wod-timer/",
   "author": {
     "name": "Movement Rebels",
     "url": "https://movementrebels.com"

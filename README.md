@@ -2,7 +2,7 @@
 
 Free, open-source workout timer for CrossFit WODs. AMRAP, EMOM, Tabata & For Time — with voice cues, circular progress ring, and dark theme.
 
-**[▶ Live Demo](https://movementrebels.github.io/wod-timer/)**
+**[▶ Live Demo](https://rustysama.github.io/wod-timer/)**
 
 Built by **[Movement Rebels](https://movementrebels.com)** — AI Training Coach
 
